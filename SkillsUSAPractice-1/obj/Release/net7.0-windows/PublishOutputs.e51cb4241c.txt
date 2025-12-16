@@ -1,0 +1,5 @@
+C:\Users\4give\OneDrive\Documents\School Files\SkillsUSA practice 2025-26\SkillsUSAPractice-1.exe
+C:\Users\4give\OneDrive\Documents\School Files\SkillsUSA practice 2025-26\SkillsUSAPractice-1.dll
+C:\Users\4give\OneDrive\Documents\School Files\SkillsUSA practice 2025-26\SkillsUSAPractice-1.deps.json
+C:\Users\4give\OneDrive\Documents\School Files\SkillsUSA practice 2025-26\SkillsUSAPractice-1.runtimeconfig.json
+C:\Users\4give\OneDrive\Documents\School Files\SkillsUSA practice 2025-26\SkillsUSAPractice-1.pdb
